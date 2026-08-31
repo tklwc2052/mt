@@ -4,7 +4,6 @@ its empty get it
 
 start commands:
 cd /workspaces/mt/server
-/usr/local/sdkman/candidates/java/8.0.502-tem/bin/java -Xms1G -Xmx2G -jar server.jar nogui
+java -jar server.jar
 
-cd /workspaces/mt/velocity
-java -jar velocity.jar
+/usr/local/sdkman/candidates/java/21-tem/bin/java -Xms512M -Xmx1G -jar velocity.jar
