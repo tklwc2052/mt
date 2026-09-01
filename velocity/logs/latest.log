@@ -1,133 +1,18 @@
-[15:49:55] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.4.0...
-[15:49:55] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
-[15:49:55] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.x.x (Linux x86_64) ciphers
-[15:49:55] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
-[15:49:55] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
-[15:49:56] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.1.1...
-[15:49:56] [main/INFO] [eaglerxserver]: (Platform: Velocity)
-[15:49:56] [main/INFO] [eaglerxserver]: Server Name: "EaglercraftXServer"
-[15:49:56] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.1.1 by lax1dude
-[15:49:56] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 2 plugins
-[15:49:56] [EaglercraftXServer - Task Executor #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-[15:49:56] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.1.1...
-[15:49:56] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
-[15:49:56] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
-[15:49:56] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (1.53s)!
-[15:49:56] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0xda393e05, L:/[0:0:0:0:0:0:0:0]:25565] successfully (Velocity method)
-[15:49:56] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0]:25565
-[15:49:57] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
-[15:50:10] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:48320) has connected
-[15:50:10] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[15:50:41] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:38962) has connected
-[15:50:41] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[15:54:46] [main/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: This command does not exist.
-[15:54:54] [main/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: This command does not exist.
-[15:55:14] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:54464) has connected
-[15:55:14] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has connected
-[16:00:32] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:54464) has disconnected
-[16:00:32] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has disconnected
-[16:01:08] [Netty epoll Worker #0/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:40168) has connected
-[16:01:08] [Netty epoll Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has connected
-[16:06:10] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:38962) has disconnected
-[16:06:10] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:06:26] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:48320) has disconnected
-[16:06:26] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:08:30] [Netty epoll Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:40168) has disconnected
-[16:08:30] [Netty epoll Worker #0/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has disconnected
-[16:12:48] [Netty epoll Worker #5/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:54034) has connected
-[16:12:48] [Netty epoll Worker #5/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[16:13:03] [Netty epoll Worker #5/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:54034) has disconnected
-[16:13:03] [Netty epoll Worker #5/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:15:33] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:43144) has connected
-[16:15:33] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[16:16:24] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:60498) has connected
-[16:16:24] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[16:17:03] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:60498) has disconnected
-[16:17:03] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:17:09] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:43144) has disconnected
-[16:17:09] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:20:01] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:53488) has connected
-[16:20:01] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[16:20:09] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:47050) has connected
-[16:20:09] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[16:27:44] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:47050) has disconnected
-[16:27:44] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:28:33] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:53488) has disconnected
-[16:28:33] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:28:49] [main/INFO] [com.velocitypowered.proxy.console.VelocityConsole]: This command does not exist.
-[16:29:06] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:35206) has connected
-[16:29:07] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[16:29:19] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:52232) has connected
-[16:29:20] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[16:52:02] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:35206) has disconnected
-[16:52:02] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:52:07] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:52232) has disconnected
-[16:52:07] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:54:14] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:56548) has connected
-[16:54:14] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[16:54:42] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:56548) has disconnected
-[16:54:42] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:56:21] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:33310) has connected
-[16:56:21] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[16:56:55] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:34786) has connected
-[16:56:55] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[16:58:33] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:33310) has disconnected
-[16:58:33] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[16:58:55] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:34786) has disconnected
-[16:58:55] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[16:59:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:46624) has connected
-[16:59:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[17:12:42] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:46624) has disconnected
-[17:12:42] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
-[17:28:29] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:35158) has connected
-[17:28:29] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[17:30:07] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:35158) has disconnected
-[17:30:07] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[17:31:21] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:56892) has connected
-[17:31:21] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[17:31:55] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:56892) has disconnected
-[17:31:55] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[17:40:39] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:46316) has connected
-[17:40:40] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[17:43:57] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:46316) has disconnected
-[17:43:57] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[17:44:38] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:47296) has connected
-[17:44:38] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[17:48:37] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:33942) has connected
-[17:48:37] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has connected
-[17:51:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:47296) has disconnected
-[17:51:11] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[17:51:41] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:43172) has connected
-[17:51:41] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[17:52:56] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:43172) has disconnected
-[17:52:56] [Netty epoll Worker #2/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[17:54:10] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:40090) has connected
-[17:54:10] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:02:41] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:40090) has disconnected
-[18:02:41] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:03:45] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:55290) has connected
-[18:03:45] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:03:52] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:55290) has disconnected
-[18:03:52] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:03:54] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:41634) has connected
-[18:03:54] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:06:59] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:41634) has disconnected
-[18:06:59] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:07:04] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:37690) has connected
-[18:07:04] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:08:32] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:37690) has disconnected
-[18:08:32] [Netty epoll Worker #1/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:09:07] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:57284) has connected
-[18:09:07] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:10:34] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:51028) has connected
-[18:10:35] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has connected
-[18:10:43] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] mutilation (/[0:0:0:0:0:0:0:1]:51028) has disconnected
-[18:10:43] [Netty epoll Worker #4/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] mutilation -> lobby has disconnected
-[18:14:17] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:57284) has disconnected
-[18:14:17] [Netty epoll Worker #3/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:14:29] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.client.AuthSessionHandler]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:40524) has connected
-[18:14:29] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has connected
-[18:14:56] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] Da_Doge_Dog (/[0:0:0:0:0:0:0:1]:40524) has disconnected
-[18:14:56] [Netty epoll Worker #6/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] Da_Doge_Dog -> lobby has disconnected
-[18:14:59] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [connected player] ilkspacedtcm (/[0:0:0:0:0:0:0:1]:33942) has disconnected
-[18:14:59] [Netty epoll Worker #7/INFO] [com.velocitypowered.proxy.connection.MinecraftConnection]: [server connection] ilkspacedtcm -> lobby has disconnected
+[21:54:18] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Booting up Velocity 3.4.0...
+[21:54:18] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading localizations...
+[21:54:19] [main/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Connections will use epoll channels, libdeflate (Linux x86_64) compression, OpenSSL 3.x.x (Linux x86_64) ciphers
+[21:54:19] [main/WARN] [com.velocitypowered.proxy.config.VelocityConfiguration]: The proxy is running in offline mode! This is a security risk and you will NOT receive any support!
+[21:54:19] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loading plugins...
+[21:54:20] [main/INFO] [eaglerxserver]: Loading EaglercraftXServer 1.1.1...
+[21:54:20] [main/INFO] [eaglerxserver]: (Platform: Velocity)
+[21:54:20] [main/INFO] [eaglerxserver]: Server Name: "EaglercraftXServer"
+[21:54:20] [main/INFO] [com.velocitypowered.proxy.plugin.VelocityPluginManager]: Loaded plugin eaglerxserver 1.1.1 by lax1dude
+[21:54:20] [main/INFO] [com.velocitypowered.proxy.VelocityServer]: Loaded 2 plugins
+[21:54:20] [EaglercraftXServer - Task Executor #0/WARN] [com.velocitypowered.proxy.network.ConnectionManager]: The server channel initializer has been replaced by java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+[21:54:20] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Enabling EaglercraftXServer 1.1.1...
+[21:54:20] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+[21:54:20] [EaglercraftXServer - Task Executor #0/INFO] [eaglerxserver]: Connected to skin cache database successfully!
+[21:54:21] [Netty epoll Boss #0/INFO] [eaglerxserver]: Listener "listener0" injected into channel [id: 0x89f22dd8, L:/[0:0:0:0:0:0:0:0]:25565] successfully (Velocity method)
+[21:54:21] [Netty epoll Boss #0/INFO] [com.velocitypowered.proxy.network.ConnectionManager]: Listening on /[0:0:0:0:0:0:0:0]:25565
+[21:54:21] [main/INFO] [com.velocitypowered.proxy.Velocity]: Done (2.94s)!
+[21:54:22] [Netty epoll Worker #0/INFO] [eaglerxserver]: You are running the latest version of EaglerXServer
