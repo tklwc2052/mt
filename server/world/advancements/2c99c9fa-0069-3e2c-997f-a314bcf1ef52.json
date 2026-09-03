@@ -1,0 +1,12 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:forest": "2026-09-02 14:49:06 +0000",
+      "minecraft:mountains": "2026-09-02 14:50:30 +0000",
+      "minecraft:wooded_mountains": "2026-09-02 14:50:54 +0000",
+      "minecraft:plains": "2026-09-02 14:48:53 +0000"
+    },
+    "done": false
+  },
+  "DataVersion": 1976
+}

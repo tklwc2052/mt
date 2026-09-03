@@ -1,137 +1,1211 @@
-[21:54:01] [Server thread/INFO]: Starting minecraft server version 1.14.4
-[21:54:01] [Server thread/INFO]: Loading properties
-[21:54:01] [Server thread/INFO]: This server is running Paper version git-Paper-245 (MC: 1.14.4) (Implementing API version 1.14.4-R0.1-SNAPSHOT)
-[21:54:01] [Server thread/INFO]: Server Ping Player Sample Count: 12
-[21:54:01] [Server thread/INFO]: Using 4 threads for Netty based IO
-[21:54:01] [Server thread/INFO]: Debug logging is disabled
-[21:54:01] [Server thread/INFO]: Default game type: SURVIVAL
-[21:54:01] [Server thread/INFO]: Generating keypair
-[21:54:01] [Server thread/INFO]: Starting Minecraft server on *:25566
-[21:54:01] [Server thread/INFO]: Using epoll channel type
-[21:54:01] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
-[21:54:01] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
-[21:54:01] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
-[21:54:01] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
-[21:54:01] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
-[21:54:01] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
-[21:54:01] [Server thread/INFO]: Preparing level "world"
-[21:54:01] [Server thread/INFO]: Reloading ResourceManager: Default, bukkit
-[21:54:11] [Server thread/INFO]: Loaded 6 recipes
-[21:54:11] [Server thread/INFO]: -------- World Settings For [world] --------
-[21:54:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
-[21:54:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[21:54:11] [Server thread/INFO]: Mob Spawn Range: 8
-[21:54:11] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:54:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[21:54:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
-[21:54:11] [Server thread/INFO]: Max TNT Explosions: 100
-[21:54:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:54:11] [Server thread/INFO]: View Distance: 10
-[21:54:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:54:11] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:54:11] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:54:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[21:54:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:54:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:54:11] [Server thread/INFO]: -------- World Settings For [world_nether] --------
-[21:54:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
-[21:54:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[21:54:11] [Server thread/INFO]: Mob Spawn Range: 8
-[21:54:11] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:54:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[21:54:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
-[21:54:11] [Server thread/INFO]: Max TNT Explosions: 100
-[21:54:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:54:11] [Server thread/INFO]: View Distance: 10
-[21:54:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:54:11] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:54:11] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:54:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[21:54:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:54:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:54:11] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
-[21:54:11] [Server thread/INFO]: Cactus Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cane Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Melon Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Mushroom Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Sapling Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Beetroot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Carrot Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Potato Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Wheat Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: NetherWart Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Vine Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Cocoa Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Bamboo Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Kelp Growth Modifier: 100%
-[21:54:11] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
-[21:54:11] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
-[21:54:11] [Server thread/INFO]: Mob Spawn Range: 8
-[21:54:11] [Server thread/INFO]: Experience Merge Radius: 3.0
-[21:54:11] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
-[21:54:11] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
-[21:54:11] [Server thread/INFO]: Max TNT Explosions: 100
-[21:54:11] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
-[21:54:11] [Server thread/INFO]: View Distance: 10
-[21:54:11] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
-[21:54:11] [Server thread/INFO]: Item Despawn Rate: 6000
-[21:54:11] [Server thread/INFO]: Item Merge Radius: 2.5
-[21:54:11] [Server thread/INFO]: Arrow Despawn Rate: 1200
-[21:54:11] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
-[21:54:11] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
-[21:54:11] [Server thread/INFO]: Preparing start region for dimension 'world'/minecraft:overworld
-[21:54:12] [Server thread/INFO]: Preparing spawn area: 0%
-[21:54:12] [Server thread/INFO]: Preparing spawn area: 0%
-[21:54:13] [Server thread/INFO]: Preparing spawn area: 17%
-[21:54:13] [Server thread/INFO]: Preparing spawn area: 17%
-[21:54:14] [Server thread/INFO]: Preparing spawn area: 100%
-[21:54:14] [Server thread/INFO]: Loaded 441 spawn chunks for world world
-[21:54:14] [Server thread/INFO]: Time elapsed: 2293 ms
-[21:54:14] [Server thread/INFO]: Preparing start region for dimension 'world_nether'/minecraft:the_nether
-[21:54:14] [Server thread/INFO]: Preparing spawn area: 0%
-[21:54:14] [Server-Worker-2/INFO]: Preparing spawn area: 100%
-[21:54:15] [Server-Worker-2/INFO]: Preparing spawn area: 100%
-[21:54:15] [Server-Worker-1/INFO]: Preparing spawn area: 100%
-[21:54:15] [Server thread/INFO]: Loaded 441 spawn chunks for world world_nether
-[21:54:15] [Server thread/INFO]: Time elapsed: 1578 ms
-[21:54:15] [Server thread/INFO]: Preparing start region for dimension 'world_the_end'/minecraft:the_end
-[21:54:15] [Server thread/INFO]: Preparing spawn area: 0%
-[21:54:16] [Server-Worker-1/INFO]: Preparing spawn area: 100%
-[21:54:16] [Server thread/INFO]: Loaded 441 spawn chunks for world world_the_end
-[21:54:16] [Server thread/INFO]: Time elapsed: 658 ms
-[21:54:16] [Server thread/INFO]: Done (14.622s)! For help, type "help"
-[21:54:16] [Server thread/INFO]: Timings Reset
+[15:47:13] [Server thread/INFO]: Starting minecraft server version 1.14.4
+[15:47:13] [Server thread/INFO]: Loading properties
+[15:47:13] [Server thread/INFO]: This server is running Paper version git-Paper-245 (MC: 1.14.4) (Implementing API version 1.14.4-R0.1-SNAPSHOT)
+[15:47:14] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[15:47:14] [Server thread/INFO]: Using 4 threads for Netty based IO
+[15:47:14] [Server thread/INFO]: Debug logging is disabled
+[15:47:14] [Server thread/INFO]: Default game type: SURVIVAL
+[15:47:14] [Server thread/INFO]: Generating keypair
+[15:47:15] [Server thread/INFO]: Starting Minecraft server on *:25566
+[15:47:15] [Server thread/INFO]: Using epoll channel type
+[15:47:15] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[15:47:15] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[15:47:15] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[15:47:15] [Server thread/WARN]: Whilst this makes it possible to use BungeeCord, unless access to your server is properly restricted, it also opens up the ability for hackers to connect with any username they choose.
+[15:47:15] [Server thread/WARN]: Please see http://www.spigotmc.org/wiki/firewall-guide/ for further information.
+[15:47:15] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[15:47:15] [Server thread/INFO]: Preparing level "world"
+[15:47:15] [Server thread/INFO]: Reloading ResourceManager: Default, bukkit
+[15:47:15] [Server thread/INFO]: Loaded 6 recipes
+[15:47:16] [Server thread/INFO]: -------- World Settings For [world] --------
+[15:47:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[15:47:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:47:16] [Server thread/INFO]: Mob Spawn Range: 8
+[15:47:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:47:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:47:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[15:47:16] [Server thread/INFO]: Max TNT Explosions: 100
+[15:47:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:47:16] [Server thread/INFO]: View Distance: 10
+[15:47:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:47:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:47:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:47:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:47:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:47:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:47:16] [Server thread/INFO]: -------- World Settings For [world_nether] --------
+[15:47:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[15:47:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:47:16] [Server thread/INFO]: Mob Spawn Range: 8
+[15:47:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:47:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:47:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[15:47:16] [Server thread/INFO]: Max TNT Explosions: 100
+[15:47:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:47:16] [Server thread/INFO]: View Distance: 10
+[15:47:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:47:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:47:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:47:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:47:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:47:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:47:16] [Server thread/INFO]: -------- World Settings For [world_the_end] --------
+[15:47:16] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cane Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Melon Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Beetroot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Carrot Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Potato Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Vine Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Cocoa Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Bamboo Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: SweetBerry Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Kelp Growth Modifier: 100%
+[15:47:16] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Ra 48 / Mi 16 / Tiv true
+[15:47:16] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[15:47:16] [Server thread/INFO]: Mob Spawn Range: 8
+[15:47:16] [Server thread/INFO]: Experience Merge Radius: 3.0
+[15:47:16] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 1 Hopper Amount: 1
+[15:47:16] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Desert: 14357617 Igloo: 14357618 Jungle: 14357619 Swamp: 14357620 Monument: 10387313Ocean: 14357621 Shipwreck: 165745295 Slime: 987234911
+[15:47:16] [Server thread/INFO]: Max TNT Explosions: 100
+[15:47:16] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[15:47:16] [Server thread/INFO]: View Distance: 10
+[15:47:16] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[15:47:16] [Server thread/INFO]: Item Despawn Rate: 6000
+[15:47:16] [Server thread/INFO]: Item Merge Radius: 2.5
+[15:47:16] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[15:47:16] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[15:47:16] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[15:47:17] [Server thread/INFO]: Preparing start region for dimension 'world'/minecraft:overworld
+[15:47:17] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:17] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:18] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:18] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-2/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-1/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server-Worker-2/INFO]: Preparing spawn area: 0%
+[15:47:28] [Server thread/INFO]: Preparing spawn area: 78%
+[15:47:29] [Server thread/INFO]: Loaded 441 spawn chunks for world world
+[15:47:29] [Server thread/INFO]: Time elapsed: 11879 ms
+[15:47:29] [Server thread/INFO]: Preparing start region for dimension 'world_nether'/minecraft:the_nether
+[15:47:29] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:29] [Server thread/INFO]: Preparing spawn area: 80%
+[15:47:30] [Server-Worker-2/INFO]: Preparing spawn area: 100%
+[15:47:30] [Server-Worker-1/INFO]: Preparing spawn area: 100%
+[15:47:30] [Server thread/INFO]: Loaded 441 spawn chunks for world world_nether
+[15:47:30] [Server thread/INFO]: Time elapsed: 1639 ms
+[15:47:30] [Server thread/INFO]: Preparing start region for dimension 'world_the_end'/minecraft:the_end
+[15:47:30] [Server thread/INFO]: Preparing spawn area: 0%
+[15:47:31] [Server-Worker-1/INFO]: Preparing spawn area: 100%
+[15:47:31] [Server thread/INFO]: Loaded 441 spawn chunks for world world_the_end
+[15:47:31] [Server thread/INFO]: Time elapsed: 789 ms
+[15:47:31] [Server thread/INFO]: Done (16.400s)! For help, type "help"
+[15:47:31] [Server thread/INFO]: Timings Reset
+[15:48:03] [User Authenticator #1/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[15:48:03] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:55808] logged in with entity id 454 at ([world]1290.532502098251, 11.0, 2362.5682802522874)
+[15:48:35] [User Authenticator #1/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[15:48:36] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:35526] logged in with entity id 705 at ([world]1343.699999988079, 11.0, 2362.4761750974226)
+[15:54:40] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[15:54:40] [Server thread/INFO]: ilkspacedtcm left the game
+[15:56:20] [User Authenticator #2/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[15:56:20] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:38178] logged in with entity id 1446 at ([world]192.69999998807907, 63.0, 67.16310826846089)
+[15:57:50] [User Authenticator #3/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[15:57:51] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:36850] logged in with entity id 2046 at ([world]1343.699999988079, 11.0, 2521.271223149079)
+[15:58:41] [Server thread/INFO]: MasonJarZ was fireballed by Blaze
+[15:59:03] [User Authenticator #4/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[15:59:03] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:49174] logged in with entity id 2672 at ([world]220.00254953662545, 68.24947197770308, 151.29951817090517)
+[15:59:17] [Server thread/INFO]: MasonJarZ was slain by Dominik
+[15:59:20] [Async Chat Thread - #0/INFO]: <MasonJarZ> wtf
+[15:59:22] [Async Chat Thread - #0/INFO]: <MasonJarZ> dominik
+[15:59:24] [Async Chat Thread - #0/INFO]: <Dominik> REH REH RHE RHE
+[16:00:05] [User Authenticator #5/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[16:00:05] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:49052] logged in with entity id 2904 at ([world]208.56160457754206, 5.0, 110.69999998807907)
+[16:02:11] [Server thread/INFO]: Dominik has made the advancement [Best Friends Forever]
+[16:04:50] [Server thread/INFO]: Da_Doge_Dog has made the advancement [Into Fire]
+[16:04:54] [Async Chat Thread - #1/INFO]: <ilkspacedtcm> YAY
+[16:05:01] [Async Chat Thread - #1/INFO]: <Da_Doge_Dog> YAYAYAYAYAYAAYAY
+[16:05:26] [Async Chat Thread - #1/INFO]: <ilkspacedtcm> we got full dim too ;)
+[16:06:53] [Server thread/INFO]: Dominik lost connection: Disconnected
+[16:06:53] [Server thread/INFO]: Dominik left the game
+[16:08:11] [User Authenticator #6/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[16:08:11] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:54130] logged in with entity id 4461 at ([world]195.75477413094382, 59.0, 110.69999998807907)
+[16:10:46] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[16:10:46] [Server thread/INFO]: Da_Doge_Dog left the game
+[16:12:12] [User Authenticator #7/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[16:12:12] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:54268] logged in with entity id 5282 at ([world_nether]-95.78441832854747, 62.0, 482.80847408729034)
+[16:13:15] [Server thread/INFO]: mutilation fell from a high place
+[16:14:01] [Server thread/INFO]: Dominik lost connection: Disconnected
+[16:14:01] [Server thread/INFO]: Dominik left the game
+[16:14:34] [User Authenticator #8/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[16:14:34] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:56450] logged in with entity id 5753 at ([world_nether]100.31044222670543, 60.0, 135.5823737622524)
+[16:15:50] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[16:15:50] [Server thread/INFO]: ilkspacedtcm left the game
+[16:16:02] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[16:16:02] [Server thread/INFO]: Da_Doge_Dog left the game
+[16:16:03] [Server thread/INFO]: Dominik lost connection: Disconnected
+[16:16:03] [Server thread/INFO]: Dominik left the game
+[16:16:29] [User Authenticator #9/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[16:16:30] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:46714] logged in with entity id 6080 at ([world_nether]-78.256406086102, 60.0, 380.69999998807907)
+[16:16:37] [Server thread/INFO]: mutilation has made the advancement [We Need to Go Deeper]
+[16:16:41] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[16:16:41] [Server thread/INFO]: Da_Doge_Dog left the game
+[16:17:04] [Server thread/INFO]: mutilation lost connection: Disconnected
+[16:17:04] [Server thread/INFO]: mutilation left the game
+[16:17:06] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[16:17:06] [Server thread/INFO]: MasonJarZ left the game
+[16:19:24] [User Authenticator #10/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[16:19:24] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:38740] logged in with entity id 6264 at ([world]1343.2885997461722, 16.0, 2496.487719684125)
+[16:19:33] [User Authenticator #10/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[16:19:33] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:56136] logged in with entity id 6531 at ([world_nether]-78.57816678449502, 60.0, 380.69999998807907)
+[16:22:33] [User Authenticator #11/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[16:22:33] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:42184] logged in with entity id 6891 at ([world_nether]101.15198889509197, 60.0, 133.63172965922928)
+[16:23:11] [Server thread/INFO]: Dominik lost connection: Disconnected
+[16:23:11] [Server thread/INFO]: Dominik left the game
+[16:25:33] [Server thread/INFO]: Unknown command. Type "/help" for help.
+[16:25:46] [Server thread/INFO]: The difficulty has been set to Hard
+[16:26:11] [User Authenticator #12/INFO]: UUID of player blake is 237360bd-e9f9-358e-a1a0-22e74a15bc15
+[16:26:11] [Server thread/INFO]: blake[/0:0:0:0:0:0:0:1:34156] logged in with entity id 7345 at ([world]143.30000001192093, 58.0, -580.1841464147217)
+[16:26:50] [Server thread/INFO]: blake lost connection: Disconnected
+[16:26:50] [Server thread/INFO]: blake left the game
+[16:26:52] [User Authenticator #12/INFO]: UUID of player blake is 237360bd-e9f9-358e-a1a0-22e74a15bc15
+[16:26:52] [Server thread/INFO]: blake[/0:0:0:0:0:0:0:1:47892] logged in with entity id 7610 at ([world]143.33277201204046, 58.0, -579.4307670888195)
+[16:27:03] [Server thread/INFO]: blake lost connection: Disconnected
+[16:27:03] [Server thread/INFO]: blake left the game
+[16:27:18] [User Authenticator #12/INFO]: UUID of player the_legend is 1eaa5821-c690-35c7-8cae-5c5efa3ca8dc
+[16:27:18] [Server thread/INFO]: the_legend[/0:0:0:0:0:0:0:1:42568] logged in with entity id 7774 at ([world]175.5, 64.0, 98.5)
+[16:27:46] [User Authenticator #12/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[16:27:46] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:42030] logged in with entity id 7896 at ([world]1291.944677344912, 63.0, 2412.0703345549323)
+[16:30:56] [User Authenticator #13/INFO]: UUID of player blake is 237360bd-e9f9-358e-a1a0-22e74a15bc15
+[16:30:56] [Server thread/INFO]: blake[/0:0:0:0:0:0:0:1:55054] logged in with entity id 8480 at ([world]143.33277201204046, 58.0, -579.4307670888195)
+[16:33:15] [Server thread/INFO]: Da_Doge_Dog was slain by Wither Skeleton
+[16:34:27] [Server thread/INFO]: Set Da_Doge_Dog's game mode to Spectator Mode
+[16:35:04] [Server thread/INFO]: the_legend lost connection: Disconnected
+[16:35:04] [Server thread/INFO]: the_legend left the game
+[16:35:23] [User Authenticator #14/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[16:35:24] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:33324] logged in with entity id 10852 at ([world]166.5, 64.0, 100.5)
+[16:35:28] [Async Chat Thread - #2/INFO]: <BloodyTearsMC> YO
+[16:36:12] [Server thread/INFO]: Set Da_Doge_Dog's game mode to Creative Mode
+[16:37:12] [Server thread/INFO]: Set Da_Doge_Dog's game mode to Survival Mode
+[16:37:50] [User Authenticator #15/INFO]: UUID of player the_legend is 1eaa5821-c690-35c7-8cae-5c5efa3ca8dc
+[16:37:50] [Server thread/INFO]: the_legend[/0:0:0:0:0:0:0:1:33110] logged in with entity id 11335 at ([world]306.69999998807907, 67.0, 314.69999998807907)
+[16:37:59] [Server thread/INFO]: the_legend has made the advancement [Sweet Dreams]
+[16:38:34] [Async Chat Thread - #3/INFO]: <blake> rhtvx c
+[16:38:42] [Server thread/INFO]: blake lost connection: Disconnected
+[16:38:42] [Server thread/INFO]: blake left the game
+[16:39:46] [User Authenticator #16/INFO]: UUID of player blake is 237360bd-e9f9-358e-a1a0-22e74a15bc15
+[16:39:46] [Server thread/INFO]: blake[/0:0:0:0:0:0:0:1:38100] logged in with entity id 12031 at ([world]145.49015472915482, 67.0, -555.4511000596905)
+[16:40:17] [Server thread/INFO]: BloodyTearsMC lost connection: Timed out
+[16:40:17] [Server thread/INFO]: BloodyTearsMC left the game
+[16:41:08] [Server thread/INFO]: blake has made the advancement [Monster Hunter]
+[16:41:23] [Server thread/INFO]: blake was shot by Skeleton
+[16:41:45] [User Authenticator #17/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[16:41:45] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:60712] logged in with entity id 12862 at ([world]216.61168650446342, 63.0, 43.42279463377226)
+[16:42:01] [Server thread/INFO]: BloodyTearsMC has made the advancement [Stone Age]
+[16:43:59] [Server thread/INFO]: BloodyTearsMC has made the advancement [Getting an Upgrade]
+[16:44:15] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[16:44:15] [Server thread/INFO]: ilkspacedtcm left the game
+[16:45:32] [User Authenticator #18/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[16:45:32] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:49618] logged in with entity id 14084 at ([world]1343.3300461573021, 11.0, 2447.0692692468933)
+[16:45:38] [Server thread/INFO]: blake lost connection: Disconnected
+[16:45:38] [Server thread/INFO]: blake left the game
+[16:48:01] [Server thread/INFO]: BloodyTearsMC has made the advancement [Acquire Hardware]
+[16:48:49] [Server thread/INFO]: BloodyTearsMC has made the advancement [Isn't It Iron Pick]
+[16:50:32] [User Authenticator #19/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[16:50:32] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:39852] logged in with entity id 15795 at ([world_nether]47.44396897744341, 45.0, 59.569930180032685)
+[16:50:46] [Server thread/INFO]: the_legend lost connection: Disconnected
+[16:50:46] [Server thread/INFO]: the_legend left the game
+[16:52:03] [Server thread/INFO]: BloodyTearsMC lost connection: Disconnected
+[16:52:03] [Server thread/INFO]: BloodyTearsMC left the game
+[16:52:05] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[16:52:05] [Server thread/INFO]: ilkspacedtcm left the game
+[16:52:05] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[16:52:05] [Server thread/INFO]: Da_Doge_Dog left the game
+[16:52:21] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[16:52:21] [Server thread/INFO]: MasonJarZ left the game
+[16:52:40] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[16:52:40] [Server thread/INFO]: Never_EndingWAR left the game
+[16:55:22] [User Authenticator #20/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[16:55:23] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:55770] logged in with entity id 16164 at ([world]1296.522876980222, 64.0, 2445.2696167394006)
+[16:55:29] [User Authenticator #20/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[16:55:29] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:45528] logged in with entity id 16404 at ([world]1311.699999988079, 64.0, 2440.8370119641086)
+[16:55:41] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> op tho
+[16:55:46] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> give
+[16:55:46] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> okay fr stop tho
+[16:55:47] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> me
+[16:55:49] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> da
+[16:55:49] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> no
+[16:55:51] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> its mine
+[16:55:51] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> bow
+[16:55:58] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> go get another bow and enchant it
+[16:56:33] [User Authenticator #21/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[16:56:33] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:45630] logged in with entity id 16489 at ([world_nether]68.69672318371062, 45.0, 65.26302948401565)
+[16:56:40] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> BRO
+[16:56:44] [Async Chat Thread - #4/INFO]: <MasonJarZ> what
+[16:56:44] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> JUST STOP
+[16:56:51] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> that was YOUR fault
+[16:57:03] [User Authenticator #21/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[16:57:04] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:49666] logged in with entity id 16501 at ([world_nether]53.30000001192093, 37.0, 52.300000011920936)
+[16:57:05] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> let me go get dims ill get you a new one
+[16:57:26] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> 1000% ur fault
+[16:57:29] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> what fucking use do you even have
+[16:57:37] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> with the fucking ass bow
+[16:57:46] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> for fucks sake
+[16:57:52] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> take the fucking bow god dam
+[16:57:54] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> but you owe me
+[16:58:02] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> and im not getting you a new chestplate
+[16:58:03] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> OWE YOU WHAT
+[16:58:09] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> a flame bow
+[16:58:13] [Async Chat Thread - #4/INFO]: <Da_Doge_Dog> you broke my chestplate
+[16:58:15] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> with power 3
+[16:58:23] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> you started the right
+[16:58:24] [User Authenticator #22/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[16:58:24] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:37430] logged in with entity id 16624 at ([world]1269.989563841663, 59.0, 2412.7253789003785)
+[16:58:25] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[16:58:25] [Server thread/INFO]: Da_Doge_Dog left the game
+[16:58:25] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> fight
+[16:58:59] [Async Chat Thread - #4/INFO]: <ilkspacedtcm> that was so stupid
+[17:03:53] [Async Chat Thread - #5/INFO]: <ilkspacedtcm> newar u there
+[17:04:18] [Async Chat Thread - #5/INFO]: <Never_EndingWAR> ye
+[17:04:27] [Async Chat Thread - #5/INFO]: <ilkspacedtcm> is ur mod color good
+[17:04:32] [Async Chat Thread - #5/INFO]: <ilkspacedtcm> like do you want it brighter
+[17:04:51] [Async Chat Thread - #5/INFO]: <Never_EndingWAR> its good
+[17:06:27] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> can u 2 stop tlking please
+[17:06:31] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> talking
+[17:06:40] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> ur going to make her say to shut our chromebooks
+[17:07:03] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> can u 2 stop talking please
+[17:07:05] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> can u 2 stop talking please
+[17:07:06] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> can u 2 stop talking please
+[17:07:11] [Server thread/INFO]: mutilation lost connection: Disconnected
+[17:07:11] [Server thread/INFO]: mutilation left the game
+[17:07:15] [Async Chat Thread - #6/INFO]: <Never_EndingWAR> ?
+[17:07:48] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[17:07:48] [Server thread/INFO]: MasonJarZ left the game
+[17:07:57] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> omg they are bums
+[17:08:05] [Async Chat Thread - #6/INFO]: <ilkspacedtcm> they cant lock in and shut up during class
+[17:09:55] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[17:09:55] [Server thread/INFO]: Never_EndingWAR left the game
+[17:10:32] [User Authenticator #23/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[17:10:32] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:58058] logged in with entity id 18358 at ([world]1262.300000011921, 65.0, 2396.266952005501)
+[17:12:30] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[17:12:30] [Server thread/INFO]: Never_EndingWAR left the game
+[17:22:27] [User Authenticator #24/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[17:22:27] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:44710] logged in with entity id 19194 at ([world_nether]90.39845665179274, 23.632941378522197, 61.67098251920915)
+[17:22:30] [Server thread/INFO]: MasonJarZ tried to swim in lava
+[17:23:53] [Async Chat Thread - #7/INFO]: <ilkspacedtcm> mason do you want to team
+[17:23:53] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[17:23:53] [Server thread/INFO]: MasonJarZ left the game
+[17:23:56] [User Authenticator #25/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[17:23:56] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:54668] logged in with entity id 19715 at ([world]199.69999998807907, 60.0, 107.69999998807907)
+[17:23:59] [Async Chat Thread - #7/INFO]: <ilkspacedtcm> mason do you want to team
+[17:24:04] [User Authenticator #25/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[17:24:04] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:49846] logged in with entity id 19837 at ([world_nether]88.70883725521051, 58.0, 65.35891972110663)
+[17:24:12] [Async Chat Thread - #7/INFO]: <ilkspacedtcm> if you have mobile controls you have to refresh
+[17:24:19] [Async Chat Thread - #7/INFO]: <MasonJarZ> no
+[17:24:21] [Async Chat Thread - #7/INFO]: <ilkspacedtcm> bum
+[17:24:30] [Async Chat Thread - #7/INFO]: <MasonJarZ> i dont care
+[17:24:53] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[17:24:53] [Server thread/INFO]: MasonJarZ left the game
+[17:25:21] [Server thread/INFO]: mutilation was slain by Magma Cube
+[17:26:10] [User Authenticator #26/INFO]: UUID of player Duakey is 4a141579-fc6f-3e80-b2bd-d0b576fd57f4
+[17:26:10] [Server thread/INFO]: Duakey[/0:0:0:0:0:0:0:1:46270] logged in with entity id 20201 at ([world]245.88511770641287, 73.0, 276.3536207581503)
+[17:26:31] [User Authenticator #26/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[17:26:31] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:58102] logged in with entity id 20291 at ([world]201.1796086808784, 61.0, 98.33667812434294)
+[17:26:35] [User Authenticator #26/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[17:26:36] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:58108] logged in with entity id 20302 at ([world]1268.6562507431488, 70.9375, 2349.970285653779)
+[17:26:43] [Async Chat Thread - #8/INFO]: <Duakey> howdy
+[17:26:43] [Server thread/INFO]: mutilation drowned
+[17:26:55] [Async Chat Thread - #8/INFO]: <Duakey> dang
+[17:27:05] [Async Chat Thread - #8/INFO]: <MasonJarZ> what are we doing
+[17:27:14] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> i dont want the bow anymore
+[17:27:17] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> take it
+[17:27:28] [Server thread/INFO]: mutilation drowned
+[17:27:33] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> i dont have ay use for it
+[17:27:36] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> i got another one
+[17:27:58] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[17:27:58] [Server thread/INFO]: Da_Doge_Dog left the game
+[17:28:01] [Async Chat Thread - #8/INFO]: <Duakey> dawg replant the crops ;-;
+[17:28:07] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> who
+[17:28:22] [Async Chat Thread - #8/INFO]: <Duakey> Dominik and mason :sob:
+[17:29:18] [User Authenticator #27/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[17:29:18] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:36866] logged in with entity id 20696 at ([world]1290.300000011921, 64.0, 2406.300000011921)
+[17:29:21] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> dgoe
+[17:29:25] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> what
+[17:29:37] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> chest
+[17:30:01] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> ty
+[17:30:03] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> mhm
+[17:30:05] [Async Chat Thread - #8/INFO]: <Duakey> ur welcome
+[17:30:18] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> the skelly spawner is like actauly so op
+[17:30:23] [Async Chat Thread - #8/INFO]: <Duakey> like me :3
+[17:30:26] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> io got to 40 lvls in like 20m
+[17:30:44] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> shit
+[17:30:49] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> we need a new anvil
+[17:31:32] [Server thread/INFO]: Duakey issued server command: /msg
+[17:31:36] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> dont enchant plz
+[17:31:39] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> k
+[17:31:43] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> i got prot 3 option
+[17:31:45] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> ait check it again
+[17:31:55] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> just in case cuz i was enchnting
+[17:31:56] [Server thread/INFO]: Duakey issued server command: /msg mutitlation are u far from spawn
+[17:31:57] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> still there
+[17:31:59] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> k
+[17:32:25] [Server thread/INFO]: Duakey issued server command: /msg mutilation are u from spawn
+[17:32:28] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> which one r u going to use
+[17:32:40] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> skelly
+[17:32:42] [Async Chat Thread - #8/INFO]: <ilkspacedtcm> k
+[17:32:46] [Async Chat Thread - #8/INFO]: <Da_Doge_Dog> more xp
+[17:34:51] [Async Chat Thread - #9/INFO]: <Duakey> how do u make trapdoors I forgot
+[17:35:05] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> 6 squares
+[17:35:05] [Async Chat Thread - #9/INFO]: <Da_Doge_Dog> same resipy as a door but sideways
+[17:35:13] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> all of them excpt top row
+[17:35:23] [Async Chat Thread - #9/INFO]: <Duakey> ty
+[17:36:22] [Async Chat Thread - #9/INFO]: <Duakey> yuhhhhhhh
+[17:37:15] [Async Chat Thread - #9/INFO]: <Da_Doge_Dog> this could take a bit
+[17:37:26] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> lol
+[17:38:10] [Async Chat Thread - #9/INFO]: <Da_Doge_Dog> p2 u2 bow
+[17:38:26] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> 8 dims :DDDD
+[17:38:33] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> ill give u half when i get back
+[17:38:40] [Async Chat Thread - #9/INFO]: <Da_Doge_Dog> YAY
+[17:38:47] [Server thread/INFO]: Duakey lost connection: Disconnected
+[17:38:47] [Server thread/INFO]: Duakey left the game
+[17:39:26] [Async Chat Thread - #9/INFO]: <Da_Doge_Dog> wtf
+[17:39:29] [Server thread/INFO]: ilkspacedtcm issued server command: /
+[17:39:30] [Async Chat Thread - #9/INFO]: <ilkspacedtcm> ?
+[17:40:33] [Async Chat Thread - #10/INFO]: <Da_Doge_Dog> my helm and shield duppedsomehow
+[17:40:39] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> hm
+[17:40:46] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> wait can i test my sword rq
+[17:40:52] [Async Chat Thread - #10/INFO]: <Da_Doge_Dog> ok
+[17:40:54] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> on skellys
+[17:40:58] [Async Chat Thread - #10/INFO]: <Da_Doge_Dog> oh ye
+[17:41:06] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> god dam
+[17:41:11] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> 3 lvls from just that
+[17:41:17] [Async Chat Thread - #10/INFO]: <Da_Doge_Dog> holy
+[17:41:17] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> low lvls, but still lvls
+[17:41:35] [Async Chat Thread - #10/INFO]: <Da_Doge_Dog> oh ye the less lvls u have the more it gives you
+[17:41:40] [User Authenticator #28/INFO]: UUID of player Duakey is 4a141579-fc6f-3e80-b2bd-d0b576fd57f4
+[17:41:40] [Server thread/INFO]: Duakey[/0:0:0:0:0:0:0:1:53362] logged in with entity id 22684 at ([world]265.30000001192093, 65.0, 197.30000001192093)
+[17:41:41] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> yea
+[17:41:48] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> it was like 12-18
+[17:41:49] [Async Chat Thread - #10/INFO]: <mutilation> mason killed a spider jockey
+[17:42:03] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> jonah
+[17:42:05] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> and mason
+[17:42:10] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> shut ur fucking trps
+[17:42:13] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> traps
+[17:42:15] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> please
+[17:42:16] [Async Chat Thread - #10/INFO]: <Duakey> bruh how do I get the stupid moblile things off my screen
+[17:42:23] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> i like it when ms tarply isnt mad
+[17:42:25] [Server thread/INFO]: MasonJarZ was blown up by Creeper
+[17:42:29] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> duck you have to refresh
+[17:42:36] [Async Chat Thread - #10/INFO]: <Duakey> bru
+[17:42:40] [Async Chat Thread - #10/INFO]: <MasonJarZ> what the actual fuck
+[17:42:41] [Async Chat Thread - #10/INFO]: <ilkspacedtcm> yea it sucks
+[17:42:55] [Async Chat Thread - #10/INFO]: <Duakey> t
+[17:43:04] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[17:43:04] [Server thread/INFO]: Da_Doge_Dog left the game
+[17:43:07] [Async Chat Thread - #10/INFO]: <Duakey> \
+[17:46:10] [Async Chat Thread - #11/INFO]: <Duakey> ow
+[17:46:33] [User Authenticator #29/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[17:46:33] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:34608] logged in with entity id 23476 at ([world]1346.1682587840749, 4.0, 2501.300000011921)
+[17:46:37] [Async Chat Thread - #11/INFO]: <Duakey> bruh istg
+[17:46:48] [Server thread/INFO]: Duakey lost connection: Disconnected
+[17:46:48] [Server thread/INFO]: Duakey left the game
+[17:47:03] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> does istg stand for "i shit this guy"?
+[17:47:04] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> hi
+[17:47:07] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> :>
+[17:47:09] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> lol
+[17:47:12] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> oh wait here
+[17:47:22] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> YAY
+[17:47:28] [Async Chat Thread - #11/INFO]: <mutilation> e
+[17:47:42] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> can i tst my bow rq
+[17:47:53] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> uh oh
+[17:47:54] [Server thread/INFO]: ilkspacedtcm has made the advancement [Take Aim]
+[17:47:57] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> OWI
+[17:47:58] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> how much
+[17:48:02] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> 3 1/2
+[17:48:04] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> k
+[17:48:11] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> let me try with chestplate
+[17:48:25] [Async Chat Thread - #11/INFO]: <Da_Doge_Dog> 2
+[17:48:27] [Async Chat Thread - #11/INFO]: <ilkspacedtcm> k
+[17:49:48] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> whatcha at
+[17:49:50] [User Authenticator #30/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[17:49:50] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:40594] logged in with entity id 23908 at ([world_nether]110.86000500663397, 60.0, 100.41542053190895)
+[17:50:17] [Server thread/INFO]: Dominik withered away
+[17:50:17] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> waittt
+[17:50:24] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> im going to go grow hella potatos
+[17:50:31] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> YAY
+[17:51:01] [Async Chat Thread - #12/INFO]: <MasonJarZ> dominik were going mining wanna come with us
+[17:51:13] [Async Chat Thread - #12/INFO]: <Dominik> let me get my stuff
+[17:51:16] [Async Chat Thread - #12/INFO]: <MasonJarZ> ok
+[17:51:20] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> nahhh
+[17:51:25] [Async Chat Thread - #12/INFO]: <MasonJarZ> we will wait on the surcae for u
+[17:51:30] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> i would have been banned just now if there was a admin watching me
+[17:51:40] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> doge i just tried to mine down twords the spawner
+[17:51:46] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> and i found dims
+[17:51:48] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> in the floor
+[17:51:51] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> w luck
+[17:52:06] [Async Chat Thread - #12/INFO]: <Dominik> mason i need pik
+[17:52:06] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> 5
+[17:52:10] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> nice
+[17:52:28] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> doge
+[17:52:29] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> kl
+[17:52:30] [User Authenticator #31/INFO]: UUID of player Duakey is 4a141579-fc6f-3e80-b2bd-d0b576fd57f4
+[17:52:30] [Server thread/INFO]: Duakey[/0:0:0:0:0:0:0:1:60334] logged in with entity id 24353 at ([world]228.85702413867756, 5.0, 110.69999998807907)
+[17:52:31] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> look behind u rq
+[17:52:32] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> wut
+[17:52:39] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> stair case this way
+[17:52:41] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> wut
+[17:52:48] [Async Chat Thread - #12/INFO]: <Duakey> it did not work bru
+[17:52:49] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> YAY
+[17:52:53] [Server thread/INFO]: Duakey lost connection: Disconnected
+[17:52:53] [Server thread/INFO]: Duakey left the game
+[17:52:56] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> what did u need me for
+[17:53:05] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> a question
+[17:53:10] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> which is
+[17:53:21] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> guess the word with only the first 3 letters
+[17:53:25] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> okay
+[17:53:28] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> nig
+[17:53:32] [Async Chat Thread - #12/INFO]: <MasonJarZ> we are going to get food on the way there dominik i have apick for u
+[17:53:41] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> nigria
+[17:53:44] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> idk how its spelled
+[17:53:50] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> oh good guess but wrong
+[17:53:53] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> its night
+[17:54:13] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> duhhh
+[17:54:34] [Server thread/INFO]: Dominik issued server command: /msg MasonJarZ -78 380 is doge and kl nether fortress
+[17:54:49] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> guess the word "b--ch"
+[17:54:53] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> bitch
+[17:54:58] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> ...
+[17:54:59] [Async Chat Thread - #12/INFO]: <MasonJarZ> birch duh
+[17:55:07] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> guys they think i care
+[17:55:07] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> kl ur so dirty minded
+[17:55:11] [Async Chat Thread - #12/INFO]: <MasonJarZ> i mean make it more obivus
+[17:55:18] [Async Chat Thread - #12/INFO]: <MasonJarZ> likem its birch
+[17:55:19] [Async Chat Thread - #12/INFO]: <ilkspacedtcm> i say no you say bitches
+[17:55:21] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> BEACH DUHHH
+[17:55:21] [Async Chat Thread - #12/INFO]: <Dominik> im out
+[17:55:38] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> wu-\
+[17:55:43] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> skelly vanished
+[17:55:53] [Async Chat Thread - #12/INFO]: <MasonJarZ> lets wait for jonah
+[17:55:58] [Async Chat Thread - #12/INFO]: <Dominik> where jhona
+[17:56:02] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> PFFFFT
+[17:56:04] [Async Chat Thread - #12/INFO]: <MasonJarZ> got any food for my dog and me
+[17:56:13] [Async Chat Thread - #12/INFO]: <Da_Doge_Dog> jonah is in my dugion
+[17:56:16] [Async Chat Thread - #12/INFO]: <MasonJarZ> ty
+[17:57:20] [Async Chat Thread - #13/INFO]: <Dominik> johna what your cords
+[17:57:26] [Async Chat Thread - #13/INFO]: <Dominik> nvm
+[17:57:40] [Async Chat Thread - #13/INFO]: <MasonJarZ> ayy hes got the donkey
+[17:57:43] [User Authenticator #32/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[17:57:43] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:59314] logged in with entity id 25181 at ([world]1292.532263594181, 64.9375, 2418.4489475752316)
+[17:57:49] [Async Chat Thread - #13/INFO]: <MasonJarZ> wheres shrek at lol
+[17:57:50] [Server thread/INFO]: Dominik issued server command: /msg MasonJarZ we shall attack doge and kl base
+[17:57:56] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> ofc its a donky
+[17:58:08] [Async Chat Thread - #13/INFO]: <MasonJarZ> wait we need to go mining
+[17:58:12] [Async Chat Thread - #13/INFO]: <MasonJarZ> follow me
+[17:58:14] [Server thread/INFO]: Dominik issued server command: /msg mutilation we shall attack doge and kl base
+[17:58:25] [Async Chat Thread - #13/INFO]: <Dominik> were my pik
+[17:59:13] [Async Chat Thread - #13/INFO]: <Dominik> mason wait
+[17:59:15] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[17:59:15] [Server thread/INFO]: ilkspacedtcm left the game
+[17:59:38] [Server thread/INFO]: mutilation was shot by Skeleton
+[17:59:43] [Server thread/INFO]: [Server] it crashed
+[17:59:45] [Server thread/INFO]: Unknown command. Type "/help" for help.
+[18:00:09] [Async Chat Thread - #13/INFO]: <Dominik> mason were you go
+[18:00:23] [Async Chat Thread - #13/INFO]: <MasonJarZ> found it
+[18:00:27] [Async Chat Thread - #13/INFO]: <MasonJarZ> ok
+[18:00:27] [Async Chat Thread - #13/INFO]: <mutilation> e
+[18:00:49] [User Authenticator #33/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[18:00:49] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:60032] logged in with entity id 26009 at ([world]1277.9706203119565, 64.0, 2419.081556545547)
+[18:00:49] [Server thread/INFO]: Dominik issued server command: /msg MasonJarZ where
+[18:01:10] [Server thread/INFO]: MasonJarZ issued server command: /msg Dominik 14 18 241
+[18:01:11] [Async Chat Thread - #13/INFO]: <Dominik> nvm
+[18:01:16] [Async Chat Thread - #13/INFO]: <MasonJarZ> thats where it is
+[18:01:18] [Server thread/INFO]: mutilation issued server command: /msg MasonJarZ i am bullshit
+[18:01:19] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> yo phantoms are crazt
+[18:01:22] [Async Chat Thread - #13/INFO]: <MasonJarZ> right down from here
+[18:01:26] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> *crazy
+[18:01:29] [Async Chat Thread - #13/INFO]: <Dominik> i need lead
+[18:01:44] [Server thread/INFO]: mutilation issued server command: /w ilkspacedtcm eat my shit
+[18:01:46] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> doge r u dont ith spawner
+[18:01:47] [Async Chat Thread - #13/INFO]: <MasonJarZ> I NEED FOOD
+[18:01:53] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> jonah wtf
+[18:02:05] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> what did he do
+[18:02:11] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> told me to eat his shit
+[18:02:16] [Server thread/INFO]: Dominik issued server command: /msg MasonJarZ ima check their base
+[18:02:16] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> bruh
+[18:02:18] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog eat my shit
+[18:02:19] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> like a bum
+[18:02:29] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> he just said the same thing to me
+[18:02:31] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> stop laughing its not funny twin
+[18:02:52] [Server thread/INFO]: mutilation issued server command: /msg mutilation e
+[18:03:10] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> YAY PROT 3 YAYAYAYAAY
+[18:03:13] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> doge
+[18:03:17] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> wut
+[18:03:22] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> should we move the etable to skelly farm
+[18:03:27] [Server thread/INFO]: mutilation issued server command: /w Never_EndingWAR eat my shit
+[18:03:28] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> oki
+[18:03:37] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> i mean like should we though
+[18:03:40] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> y'all gonna fight over prot 3 like you did mending and flame?
+[18:03:47] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> oh shush
+[18:03:54] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> we made up from that
+[18:03:58] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> that was like so 1:00
+[18:04:01] [Async Chat Thread - #13/INFO]: <MasonJarZ> dominik come back
+[18:04:06] [Server thread/INFO]: mutilation issued server command: /w ilkspacedtcm eat my shit
+[18:04:20] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> this kid thing hes funny holy shit
+[18:04:26] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog eat my shit
+[18:04:27] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> keeps telling me to eat his shit
+[18:04:32] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> ive got one better for you
+[18:04:37] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> eat my pussy
+[18:04:41] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> its better for you
+[18:04:52] [Server thread/INFO]: Da_Doge_Dog issued server command: /tell mutilation eat your own shit
+[18:04:57] [Server thread/INFO]: mutilation issued server command: /w ilkspacedtcm let me slit your throat
+[18:05:03] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> hmmm
+[18:05:05] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> kl
+[18:05:09] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> wut
+[18:05:17] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog let me slit your throat
+[18:05:37] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> we could just move down here fully lwk
+[18:05:42] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr back
+[18:05:43] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> kl
+[18:05:46] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> wut
+[18:05:57] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> sweeping eadge 3 keep or pass
+[18:06:07] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> etable or vi
+[18:06:11] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> e table
+[18:06:17] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> uhhh, do you have it already
+[18:06:21] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> like se 2
+[18:06:24] [Server thread/INFO]: mutilation issued server command: /w let me slit your throat
+[18:06:29] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> ima just pass
+[18:06:34] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> not usful in pvp
+[18:06:38] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> yea ig
+[18:06:39] [Server thread/WARN]: 056aa6b6-e79d-463c-bd38-aaee81459070 (vehicle of Dominik) moved wrongly!
+[18:06:39] [Server thread/WARN]: 056aa6b6-e79d-463c-bd38-aaee81459070 (vehicle of Dominik) moved wrongly!
+[18:07:01] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog let me slit your throat
+[18:07:16] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog let me slit your throat
+[18:07:22] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> bro
+[18:07:26] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> wut
+[18:07:29] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog let me slit your throat
+[18:07:30] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> jonah is treating me
+[18:07:31] [Async Chat Thread - #13/INFO]: <Dominik> i see a yellow bed
+[18:07:41] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> he is saying let me slit your throught
+[18:07:47] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog let me slit your throat
+[18:07:49] [Server thread/INFO]: No player was found
+[18:07:59] [Server thread/INFO]: mutilation lost connection: stfu its not funny
+[18:07:59] [Server thread/INFO]: mutilation left the game
+[18:07:59] [Server thread/INFO]: Kicked mutilation: stfu its not funny
+[18:07:59] [Server thread/WARN]: handleDisconnection() called twice
+[18:08:11] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> take a ss of it doge
+[18:08:19] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> done
+[18:08:21] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> ill send it to someone and get him in troble
+[18:08:37] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> yo
+[18:08:41] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> wut
+[18:08:45] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> fire asspect 2 keep or pass
+[18:08:48] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> etable
+[18:08:49] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> pass
+[18:08:51] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr
+[18:08:52] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> you already have it right
+[18:08:59] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> no i got 1
+[18:09:05] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> oh uh
+[18:09:08] [Server thread/INFO]: Dominik was shot by Pillager
+[18:09:08] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> id still pass
+[18:09:09] [User Authenticator #34/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[18:09:09] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:52588] logged in with entity id 28339 at ([world]186.2430509274304, 59.0, 60.499019137581364)
+[18:09:12] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr
+[18:09:22] [Server thread/INFO]: mutilation issued server command: /w ilkspacedtcm fine ill stop
+[18:09:42] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> fahh
+[18:09:49] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> bruh ima just do sharp 2 for now
+[18:09:55] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> doge when u come down to spawner next can u pring some uncooked pottos
+[18:10:07] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> uncooked?
+[18:10:10] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> yea
+[18:10:16] [Async Chat Thread - #13/INFO]: <mutilation> t/w MasonJarZ shit shit shit shit shit shit shit shit shit shit shit shit shit
+[18:10:18] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> uh sure
+[18:10:22] [Async Chat Thread - #13/INFO]: <MasonJarZ> wtf
+[18:10:23] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> im going to spam grow them down here while i wait for skellys
+[18:10:26] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> bro
+[18:10:28] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> jonah
+[18:10:32] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> genuinly
+[18:10:36] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> shut the fuh up
+[18:10:40] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> shut the fuck up you hoe
+[18:10:42] [Server thread/INFO]: mutilation issued server command: /msg MasonJarZ shit shit shit shit shit shit
+[18:10:52] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> ga-damn
+[18:10:57] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> nobody wants to deal with your retardedness
+[18:11:11] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> like no offence
+[18:11:14] [Server thread/INFO]: mutilation issued server command: /w Never_EndingWAR fah
+[18:11:16] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> but it gets to a point
+[18:11:22] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> BUM
+[18:11:32] [Server thread/INFO]: ilkspacedtcm issued server command: /tell Da_Doge_Dog was that too much i feel bad
+[18:11:33] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> JONAH STOP BEING A BUM
+[18:11:48] [Async Chat Thread - #13/INFO]: <MasonJarZ> fr
+[18:11:50] [Server thread/INFO]: Da_Doge_Dog issued server command: /tell ilkspacedtcm kinda
+[18:11:58] [Async Chat Thread - #13/INFO]: <MasonJarZ> he has beenn being a goofy ass the whole peirod
+[18:12:06] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> as if you havent
+[18:12:07] [Async Chat Thread - #13/INFO]: <MasonJarZ> like bro
+[18:12:07] [Async Chat Thread - #13/INFO]: <mutilation> but being a bum is my whole thing
+[18:12:12] [Async Chat Thread - #13/INFO]: <MasonJarZ> ...
+[18:12:19] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> BUM BUM
+[18:12:20] [Async Chat Thread - #13/INFO]: <MasonJarZ> i didnt type that in there
+[18:12:24] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> bro got mad at the call out
+[18:12:39] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> doge
+[18:12:43] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> should we move down here
+[18:12:44] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> yo newar
+[18:12:52] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> cant i test sharp 2 on u rq
+[18:13:00] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog im a bum im a bum im a bum im a bum im a bum im a bum IM A BUM
+[18:13:01] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> k
+[18:13:03] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> no fire asspect
+[18:13:11] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> how much
+[18:13:14] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> eh 2 hearts
+[18:13:18] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr bet
+[18:13:18] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> try again
+[18:13:24] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr
+[18:13:28] [Server thread/INFO]: mutilation issued server command: /w Da_Doge_Dog im a BUM
+[18:13:34] [Async Chat Thread - #13/INFO]: <Never_EndingWAR> yeah 2 hearts definitly
+[18:13:37] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> alr
+[18:13:40] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> not bad
+[18:13:46] [Server thread/INFO]: mutilation issued server command: /w MasonJarZ im a bum
+[18:14:14] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> TAKE DIS
+[18:14:17] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> lol
+[18:14:27] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> ._.
+[18:14:32] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> wait
+[18:14:35] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> do u have potat
+[18:14:37] [Server thread/INFO]: Dominik was shot by Pillager
+[18:14:41] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> oh shi i forgot potato
+[18:14:55] [Server thread/INFO]: Dominik lost connection: Disconnected
+[18:14:55] [Server thread/INFO]: Dominik left the game
+[18:15:19] [User Authenticator #35/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[18:15:19] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:32906] logged in with entity id 30552 at ([world]222.69999998807907, 66.0, 145.69999998807907)
+[18:15:33] [Async Chat Thread - #13/INFO]: <Da_Doge_Dog> cya guys at club
+[18:15:35] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> cya
+[18:15:36] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[18:15:36] [Server thread/INFO]: Da_Doge_Dog left the game
+[18:15:41] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> uh guys
+[18:15:45] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> just rember i wont be there
+[18:15:52] [Async Chat Thread - #13/INFO]: <ilkspacedtcm> or i wont for most of the time
+[18:17:02] [Server thread/INFO]: Dominik lost connection: Disconnected
+[18:17:02] [Server thread/INFO]: Dominik left the game
+[18:17:44] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[18:17:44] [Server thread/INFO]: Never_EndingWAR left the game
+[18:18:03] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[18:18:03] [Server thread/INFO]: ilkspacedtcm left the game
+[18:18:04] [Server thread/INFO]: mutilation lost connection: Disconnected
+[18:18:04] [Server thread/INFO]: mutilation left the game
+[18:18:13] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[18:18:13] [Server thread/INFO]: MasonJarZ left the game
+[18:20:06] [User Authenticator #36/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[18:20:06] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:44738] logged in with entity id 31171 at ([world]1287.0870626892251, 65.0625, 2412.699999988079)
+[18:21:10] [User Authenticator #37/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[18:21:10] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:56346] logged in with entity id 31426 at ([world]1348.699999988079, 5.0, 2500.559296772742)
+[18:23:45] [User Authenticator #38/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[18:23:45] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:44156] logged in with entity id 31816 at ([world]1294.1716262784335, 64.0, 2414.098614899245)
+[18:27:25] [Server thread/INFO]: Da_Doge_Dog issued server command: /tell Never_EndingWAR dont look back
+[18:28:13] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[18:28:13] [Server thread/INFO]: ilkspacedtcm left the game
+[18:29:32] [User Authenticator #39/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[18:29:32] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:39792] logged in with entity id 32319 at ([world]13.69999998807906, 63.0, 243.17019694647902)
+[18:29:41] [User Authenticator #39/INFO]: UUID of player Billy_Bob_Joe is 3ed1739e-a7b8-39d6-92bc-fac799fa8d50
+[18:29:41] [Server thread/INFO]: Billy_Bob_Joe[/0:0:0:0:0:0:0:1:53680] logged in with entity id 32393 at ([world]175.5, 64.0, 90.5)
+[18:29:53] [Server thread/INFO]: mutilation lost connection: Kicked by an operator
+[18:29:53] [Server thread/INFO]: mutilation left the game
+[18:29:53] [Server thread/INFO]: Kicked mutilation: Kicked by an operator
+[18:29:53] [Server thread/WARN]: handleDisconnection() called twice
+[18:29:59] [User Authenticator #39/INFO]: UUID of player mutilation is 446c893e-ac4d-3071-9029-fb71e47a9d19
+[18:29:59] [Server thread/INFO]: mutilation[/0:0:0:0:0:0:0:1:32800] logged in with entity id 32511 at ([world]13.470185858526115, 63.0, 241.6844741425429)
+[18:30:06] [Server thread/INFO]: mutilation lost connection: Kicked by an operator
+[18:30:06] [Server thread/INFO]: mutilation left the game
+[18:30:06] [Server thread/INFO]: Kicked mutilation: Kicked by an operator
+[18:30:06] [Server thread/WARN]: handleDisconnection() called twice
+[18:30:17] [User Authenticator #39/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[18:30:17] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:53894] logged in with entity id 32540 at ([world]1347.5767341877358, 5.0, 2501.6162246247563)
+[18:30:26] [Server thread/INFO]: Da_Doge_Dog has made the advancement [Take Aim]
+[18:31:03] [Server thread/INFO]: Never_EndingWAR has made the advancement [Hot Stuff]
+[18:31:50] [Server thread/INFO]: Billy_Bob_Joe lost connection: Disconnected
+[18:31:50] [Server thread/INFO]: Billy_Bob_Joe left the game
+[18:32:19] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[18:32:19] [Server thread/INFO]: ilkspacedtcm left the game
+[18:32:27] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[18:32:27] [Server thread/INFO]: Da_Doge_Dog left the game
+[18:33:07] [User Authenticator #40/INFO]: UUID of player Billy_Bob_Joe is 3ed1739e-a7b8-39d6-92bc-fac799fa8d50
+[18:33:07] [Server thread/INFO]: Billy_Bob_Joe[/0:0:0:0:0:0:0:1:40306] logged in with entity id 32927 at ([world]168.4875338721493, 68.0, 124.31614212016521)
+[18:34:04] [User Authenticator #40/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[18:34:04] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:56176] logged in with entity id 33180 at ([world]1247.5915110338192, 11.0, 2339.5532471850775)
+[18:34:54] [Server thread/INFO]: Billy_Bob_Joe was shot by Skeleton
+[18:35:45] [Server thread/INFO]: Da_Doge_Dog issued server command: /tell Never_EndingWAR bro is going to the wrong side of the world lol
+[18:37:44] [Server thread/INFO]: Billy_Bob_Joe has made the advancement [Stone Age]
+[18:38:02] [Server thread/INFO]: Billy_Bob_Joe has made the advancement [Getting an Upgrade]
+[18:41:13] [Server thread/INFO]: Never_EndingWAR has made the advancement [Diamonds!]
+[18:42:30] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[18:42:30] [Server thread/INFO]: Da_Doge_Dog left the game
+[18:43:44] [Server thread/INFO]: Billy_Bob_Joe has made the advancement [Acquire Hardware]
+[18:43:57] [Server thread/INFO]: Billy_Bob_Joe has made the advancement [Isn't It Iron Pick]
+[18:44:02] [User Authenticator #41/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[18:44:02] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:56596] logged in with entity id 34694 at ([world]1346.0066159311766, 5.0, 2501.478352886494)
+[18:44:47] [Server thread/INFO]: Billy_Bob_Joe has made the advancement [Suit Up]
+[18:51:05] [Server thread/INFO]: Never_EndingWAR was burnt to a crisp whilst fighting Da_Doge_Dog
+[18:51:18] [User Authenticator #42/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[18:51:18] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:44066] logged in with entity id 35670 at ([world]13.699999988079071, 63.0, 241.30000001192093)
+[18:52:20] [Server thread/INFO]: Da_Doge_Dog has made the advancement [Hot Stuff]
+[18:53:15] [User Authenticator #43/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[18:53:15] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:39508] logged in with entity id 36512 at ([world]1348.699999988079, 5.0, 2500.3563035240863)
+[18:53:21] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> hi guys
+[18:53:23] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> hi kl
+[18:53:25] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> aparently
+[18:53:32] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> my dent apmt was at 330
+[18:53:36] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> bruh
+[18:53:46] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> where are my pot
+[18:53:58] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> up ur ahhh jk
+[18:54:06] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> btw kl
+[18:54:11] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> can i test my bow
+[18:54:18] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> sure as long as i can test mine
+[18:54:22] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> ok
+[18:54:34] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> 1 heart
+[18:54:43] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> llololol
+[18:54:46] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> bruh
+[18:54:52] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> my turn
+[18:54:53] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> okay where are my potatos though
+[18:54:58] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> 2
+[18:55:02] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> alr
+[18:55:03] [User Authenticator #44/INFO]: UUID of player Dominik is d2a083ff-a805-34e8-9b5f-dde8aa6bf44d
+[18:55:03] [Server thread/INFO]: Dominik[/0:0:0:0:0:0:0:1:38620] logged in with entity id 37019 at ([world]415.1549128868601, 70.0, 635.897651423051)
+[18:55:31] [Async Chat Thread - #14/INFO]: <ilkspacedtcm> ty
+[18:55:34] [Async Chat Thread - #14/INFO]: <Da_Doge_Dog> yw
+[18:56:44] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> oh ye my bow does like
+[18:56:50] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> 50 damage to him
+[18:57:16] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> bro
+[18:57:19] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> what
+[18:57:20] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> ur just taking my shit atp
+[18:57:31] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> noo he died
+[18:57:35] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> doge killed me and put my stuff in the chest
+[18:57:37] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> hes getting his stuff
+[18:57:38] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> he took my book s tho
+[18:57:39] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> IDIOT
+[18:57:52] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> litarly saw what u took and my books were apart of it
+[18:58:22] [Server thread/INFO]: Dominik was shot by Pillager
+[18:58:24] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> maybe it got mixed up. you dont HAVE to assume im trying to be mean
+[18:58:27] [Server thread/INFO]: Dominik issued server command: /back
+[18:58:34] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> i can still say ur taking my stuff
+[18:58:38] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> never said u were being mean
+[18:58:39] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> there. i just put it back
+[18:59:24] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> yo y r u in the middle of the freaking walkway
+[18:59:35] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> this wasnt the orginal walkway
+[19:00:22] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> doge
+[19:00:26] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> look in bottom chest
+[19:00:39] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> all that from like 2 stacks of onemeal
+[19:00:48] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> bone
+[19:00:55] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> shiot anyone got wood
+[19:01:00] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> also what happened to the anvil
+[19:01:18] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> wut
+[19:01:18] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> also what happened to the anvil
+[19:01:23] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> it broke
+[19:01:24] [Async Chat Thread - #15/INFO]: <Never_EndingWAR> doge broke it
+[19:01:25] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> did it break
+[19:01:25] [Async Chat Thread - #15/INFO]: <ilkspacedtcm> k
+[19:01:42] [Async Chat Thread - #15/INFO]: <Da_Doge_Dog> i used it once and it broke ;-;
+[19:02:48] [Server thread/INFO]: Da_Doge_Dog issued server command: /tell Never_EndingWAR bros going the wrong way
+[19:02:54] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> smelt those potatos
+[19:02:56] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> btw
+[19:03:02] [Server thread/INFO]: Dominik lost connection: Disconnected
+[19:03:02] [Server thread/INFO]: Dominik left the game
+[19:03:28] [User Authenticator #45/INFO]: UUID of player Dominator is f3835860-cc05-3604-b886-52fffc0f6c95
+[19:03:28] [Server thread/INFO]: Dominator[/0:0:0:0:0:0:0:1:54902] logged in with entity id 40922 at ([world]181.5, 62.0, 89.5)
+[19:03:36] [Async Chat Thread - #16/INFO]: <Dominator> maosn
+[19:03:40] [Async Chat Thread - #16/INFO]: <Dominator> jhon
+[19:03:57] [Async Chat Thread - #16/INFO]: <Dominator> mason and jhona
+[19:03:58] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> so whats gooin on
+[19:04:01] [Server thread/INFO]: Billy_Bob_Joe lost connection: Timed out
+[19:04:01] [Server thread/INFO]: Billy_Bob_Joe left the game
+[19:04:07] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> why is everyone down here
+[19:04:12] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> and why do you keep hitting him
+[19:04:14] [Async Chat Thread - #16/INFO]: <Dominator> down were
+[19:04:17] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> cuz
+[19:04:39] [Server thread/INFO]: Never_EndingWAR was slain by Da_Doge_Dog
+[19:04:57] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> you bums
+[19:05:02] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> stop
+[19:05:19] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> doge stoll my stuff, killed me, and didnt say where my stuff was
+[19:05:21] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> bro my armor is gonna break again
+[19:05:39] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> im so done
+[19:05:46] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> can we just like not kill eachother
+[19:05:52] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> in the shit ive built at least
+[19:05:53] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> and his armor is "more important" that all of my stuff and my life
+[19:05:54] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> TELL HIM THAT
+[19:06:01] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> no doge
+[19:06:06] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> you atacked him first
+[19:06:15] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> cap u shouldnt have put the laa there
+[19:06:15] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> ya cuz hes being a bum
+[19:06:19] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> it was a death with
+[19:06:22] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> wish
+[19:06:32] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> so both or ur guyses faults here
+[19:06:35] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> nah
+[19:06:43] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> tf u mean nah
+[19:07:06] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> are you comming to get ur stuff
+[19:07:12] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> ill explain when i collect my stuff
+[19:07:17] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> okay ig
+[19:08:13] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> bro doge is acting like he has to defend himself against me
+[19:08:22] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> im only unechanted iron
+[19:08:22] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> CUZ I AM
+[19:08:28] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> U HAD LAVA
+[19:08:42] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> because u killed me and didnt give me my stuff back
+[19:08:46] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> doge do we have a anvil upstairs
+[19:08:56] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> i just made a new one
+[19:08:59] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> also if u guys keep fighting im kicking someone from team
+[19:09:12] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> bruh
+[19:09:25] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> problably kick the guy who is killing you and me over stupid little things
+[19:09:38] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> stipid things?
+[19:09:47] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> u fucking pured lava on me
+[19:09:52] [Server thread/INFO]: Dominator has made the advancement [Acquire Hardware]
+[19:09:54] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> ooh languadge
+[19:09:56] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> i would kick based off of cotributions to the team, who has more play time ect ect
+[19:10:07] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> bro everyone curses dumb ahh
+[19:10:12] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> hehe fuck
+[19:10:24] [Async Chat Thread - #16/INFO]: <MasonJarZ> oh heavens
+[19:10:27] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> impostor he he
+[19:10:31] [Server thread/INFO]: Dominator lost connection: Disconnected
+[19:10:31] [Server thread/INFO]: Dominator left the game
+[19:10:33] [Async Chat Thread - #16/INFO]: <MasonJarZ> oh goodness greatioous
+[19:10:36] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> ur boots broke btw
+[19:10:36] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> kl
+[19:10:38] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> i feel targeted, just because i dont have as many screen time privilages as you all
+[19:10:42] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> can i get like 2 diamond
+[19:10:43] [User Authenticator #46/INFO]: UUID of player Dominating is 1a4e583b-dc1d-39bc-a694-127e4628df09
+[19:10:43] [Server thread/INFO]: Dominating[/0:0:0:0:0:0:0:1:35020] logged in with entity id 42764 at ([world]179.5, 64.0, 102.5)
+[19:10:51] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> ty
+[19:10:54] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> doesnt mean you can kick me over the person who brings conflict
+[19:10:56] [Async Chat Thread - #16/INFO]: <Dominating> mason
+[19:10:59] [Async Chat Thread - #16/INFO]: <Dominating> jhona
+[19:11:00] [Async Chat Thread - #16/INFO]: <MasonJarZ> yes
+[19:11:04] [Async Chat Thread - #16/INFO]: <Dominating> were are you
+[19:11:04] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> the argument is over
+[19:11:14] [Async Chat Thread - #16/INFO]: <MasonJarZ> first of all
+[19:11:16] [Async Chat Thread - #16/INFO]: <ilkspacedtcm> if i check logs and more shit has happpened im shutting it dwn for the rest of the week
+[19:11:19] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[19:11:19] [Server thread/INFO]: ilkspacedtcm left the game
+[19:11:22] [Async Chat Thread - #16/INFO]: <MasonJarZ> lets start with this question:
+[19:11:30] [Async Chat Thread - #16/INFO]: <MasonJarZ> WHO ARE YOU? DOMINATOR
+[19:11:32] [Async Chat Thread - #16/INFO]: <Dominating> ?
+[19:11:33] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> ok DAD
+[19:11:57] [Async Chat Thread - #16/INFO]: <Dominating> briuh its me im stuck and theres these piligers that traped me
+[19:12:05] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> alr vro
+[19:12:08] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> cap
+[19:12:12] [Async Chat Thread - #16/INFO]: <Dominating> so i got my stuff and left
+[19:12:14] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> lets just move on
+[19:12:16] [Async Chat Thread - #16/INFO]: <Dominating> dominik
+[19:12:19] [Async Chat Thread - #16/INFO]: <MasonJarZ> ok
+[19:12:20] [Async Chat Thread - #16/INFO]: <Dominating> thats me
+[19:12:20] [Async Chat Thread - #16/INFO]: <MasonJarZ> bro
+[19:12:21] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> so kl doesnt fuck us
+[19:12:22] [Async Chat Thread - #16/INFO]: <MasonJarZ> ok
+[19:12:29] [Async Chat Thread - #16/INFO]: <MasonJarZ> im in thre cave rn
+[19:12:38] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> yeah, i dont want kl to f*ck me either\
+[19:12:42] [Async Chat Thread - #16/INFO]: <MasonJarZ> getting some resocurces
+[19:12:47] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> yessir
+[19:12:55] [Server thread/INFO]: Dominating issued server command: /msg MasonJarZ go to 500 1000
+[19:12:56] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> alr well i gtg
+[19:12:58] [Async Chat Thread - #16/INFO]: <MasonJarZ> i will be up there soon
+[19:12:59] [Async Chat Thread - #16/INFO]: <Da_Doge_Dog> cya bguys
+[19:13:00] [Async Chat Thread - #16/INFO]: <MasonJarZ> ok
+[19:13:02] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[19:13:02] [Server thread/INFO]: Da_Doge_Dog left the game
+[19:13:03] [Async Chat Thread - #16/INFO]: <Never_EndingWAR> byeeee
+[19:13:12] [Server thread/INFO]: [Server] 500 1000 is a weird location
+[19:13:26] [Async Chat Thread - #16/INFO]: <Dominating> bruh thats where im stuck
+[19:13:48] [Async Chat Thread - #16/INFO]: <Dominating> and stop looking at private information
+[19:15:29] [Async Chat Thread - #17/INFO]: <MasonJarZ> im not going there bro
+[19:15:51] [Async Chat Thread - #17/INFO]: <MasonJarZ> for a few reasons and I wont say why bcz its private info
+[19:16:19] [Async Chat Thread - #17/INFO]: <Dominating> holy this dely
+[19:16:24] [Async Chat Thread - #17/INFO]: <Never_EndingWAR> lol fr
+[19:16:32] [Async Chat Thread - #17/INFO]: <MasonJarZ> ik its so bad
+[19:16:53] [Async Chat Thread - #17/INFO]: <Dominating> i cant even kill a cow strait
+[19:16:59] [Async Chat Thread - #17/INFO]: <Never_EndingWAR> so true
+[19:17:07] [Async Chat Thread - #17/INFO]: <Never_EndingWAR> happened to me earlier
+[19:17:20] [Async Chat Thread - #17/INFO]: <MasonJarZ> ayyy la peace
+[19:19:55] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[19:19:55] [Server thread/INFO]: Never_EndingWAR left the game
+[19:20:20] [Server thread/INFO]: Dominating was shot by Pillager
+[19:20:32] [Async Chat Thread - #18/INFO]: <Dominating> im tryna kill them
+[19:22:43] [User Authenticator #47/INFO]: UUID of player Never_EndingWAR is ddbf4e41-3807-39ba-a7e1-8fd13a3f04ef
+[19:22:43] [Server thread/INFO]: Never_EndingWAR[/0:0:0:0:0:0:0:1:33474] logged in with entity id 45574 at ([world]1348.6389938891707, 14.563915811060813, 2496.699999988079)
+[19:25:39] [Server thread/INFO]: Never_EndingWAR lost connection: Disconnected
+[19:25:39] [Server thread/INFO]: Never_EndingWAR left the game
+[19:26:11] [Server thread/INFO]: Dominating lost connection: Disconnected
+[19:26:11] [Server thread/INFO]: Dominating left the game
+[19:27:37] [User Authenticator #48/INFO]: UUID of player Dominating is 1a4e583b-dc1d-39bc-a694-127e4628df09
+[19:27:37] [Server thread/INFO]: Dominating[/0:0:0:0:0:0:0:1:47270] logged in with entity id 46683 at ([world]616.9219671987493, 69.0, 915.3658300223775)
+[19:28:56] [Server thread/INFO]: Dominating has made the advancement [Stone Age]
+[19:30:42] [Async Chat Thread - #19/INFO]: <MasonJarZ> 2 ermalds
+[19:30:48] [Server thread/INFO]: Dominating was shot by Skeleton
+[19:31:36] [Async Chat Thread - #19/INFO]: <Dominating> i give up
+[19:31:40] [Server thread/INFO]: Dominating lost connection: Disconnected
+[19:31:40] [Server thread/INFO]: Dominating left the game
+[19:50:09] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[19:50:09] [Server thread/INFO]: MasonJarZ left the game
+[19:52:21] [User Authenticator #49/INFO]: UUID of player MasonJarZ is bffe0c31-8b05-35df-b26d-86bad58781fc
+[19:52:21] [Server thread/INFO]: MasonJarZ[/0:0:0:0:0:0:0:1:38826] logged in with entity id 48370 at ([world]21.53707653774351, 14.0, 243.88451489605018)
+[19:52:32] [Async Chat Thread - #20/INFO]: <MasonJarZ> my game crashed
+[20:13:56] [Server thread/INFO]: MasonJarZ lost connection: Disconnected
+[20:13:56] [Server thread/INFO]: MasonJarZ left the game
+[20:46:37] [User Authenticator #50/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[20:46:37] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:49394] logged in with entity id 49492 at ([world]279.3899923780547, 29.0, 255.39983833289162)
+[20:47:06] [Server thread/INFO]: BloodyTearsMC lost connection: Disconnected
+[20:47:06] [Server thread/INFO]: BloodyTearsMC left the game
+[20:49:05] [User Authenticator #51/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[20:49:05] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:35422] logged in with entity id 49604 at ([world]291.58433201770356, 29.0, 255.4541893440769)
+[20:49:08] [Server thread/INFO]: BloodyTearsMC lost connection: Disconnected
+[20:49:08] [Server thread/INFO]: BloodyTearsMC left the game
+[21:26:04] [User Authenticator #52/INFO]: UUID of player Dominating is 1a4e583b-dc1d-39bc-a694-127e4628df09
+[21:26:04] [Server thread/INFO]: Dominating[/0:0:0:0:0:0:0:1:45684] logged in with entity id 49611 at ([world]264.7209914552477, 64.0, 234.70344506518643)
+[21:31:50] [Server thread/INFO]: Dominating has made the advancement [Sweet Dreams]
+[21:34:01] [Server thread/INFO]: [Server] hi
+[21:34:04] [Async Chat Thread - #21/INFO]: <Dominating> ello
+[21:38:24] [Server thread/INFO]: [Server] what are ur cords
+[21:38:40] [Async Chat Thread - #22/INFO]: <Dominating> imin my base so no
+[21:38:50] [Server thread/INFO]: [Server] wait i can see ur login ones so we good
+[21:39:00] [Async Chat Thread - #22/INFO]: <Dominating> bruh
+[21:39:04] [Server thread/INFO]: [Server] wanted to make sure u wernt getting too close to my base :,)
+[21:39:11] [Async Chat Thread - #22/INFO]: <Dominating> basicly cheating
+[21:39:16] [Server thread/INFO]: [Server] nuh uh
+[21:41:47] [User Authenticator #53/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[21:41:48] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:54446] logged in with entity id 53577 at ([world]1277.1970079176015, 68.0, 2382.3517818046153)
+[21:43:33] [Async Chat Thread - #23/INFO]: <ilkspacedtcm> guys do i make potatos for the entire server
+[21:43:53] [Async Chat Thread - #23/INFO]: <Dominating> sweet berry bbush
+[21:47:28] [Server thread/INFO]: Dominating has made the advancement [Monster Hunter]
+[21:48:45] [Server thread/INFO]: Dominating has made the advancement [Suit Up]
+[21:49:51] [Async Chat Thread - #24/INFO]: <ilkspacedtcm> if a girl told you she owuld piss her pants just for you, what would you do
+[21:50:09] [Server thread/INFO]: Dominating has made the advancement [Acquire Hardware]
+[21:50:15] [Async Chat Thread - #24/INFO]: <Dominating> idk
+[21:56:09] [Async Chat Thread - #25/INFO]: <ilkspacedtcm> brb
+[21:56:11] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[21:56:11] [Server thread/INFO]: ilkspacedtcm left the game
+[21:56:51] [User Authenticator #54/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[21:56:51] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:55184] logged in with entity id 56392 at ([world]1348.1816032513816, 5.0, 2500.891478057745)
+[21:58:25] [Async Chat Thread - #26/INFO]: <Dominating> where you at
+[21:58:30] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> my bsase
+[21:58:47] [Async Chat Thread - #26/INFO]: <Dominating> how many viligers you kidnapped
+[21:58:54] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> like 3
+[21:59:03] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> everyone else died
+[21:59:14] [Async Chat Thread - #26/INFO]: <Dominating> bruh
+[21:59:18] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> why
+[22:00:15] [Async Chat Thread - #26/INFO]: <Dominating> theres no way you got only 3
+[22:00:38] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> i mean we have 4
+[22:00:43] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> bud we breeded that guy
+[22:00:46] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> but
+[22:01:24] [Server thread/INFO]: Dominating has made the advancement [Best Friends Forever]
+[22:01:44] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> that remids me
+[22:02:10] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> wait holy shit its day 99
+[22:02:34] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:35] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:36] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:36] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:02:36] [Server thread/WARN]: 08a322e8-2bcb-47a4-bfff-a204dd7b567f (vehicle of Dominating) moved wrongly!
+[22:03:00] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> sleep r
+[22:03:03] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> q
+[22:03:16] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> pls
+[22:03:21] [Async Chat Thread - #26/INFO]: <Dominating> why
+[22:03:24] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> its night
+[22:03:29] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> and ineed to skip
+[22:03:56] [Async Chat Thread - #26/INFO]: <Dominating> my horse dissapered
+[22:04:02] [Async Chat Thread - #26/INFO]: <ilkspacedtcm> can u sleep
+[22:04:37] [Server thread/INFO]: Dominating lost connection: Disconnected
+[22:04:37] [Server thread/INFO]: Dominating left the game
+[22:05:05] [Async Chat Thread - #27/INFO]: <ilkspacedtcm> ty
+[22:09:17] [Server thread/INFO]: ilkspacedtcm has made the advancement [Best Friends Forever]
+[22:09:23] [Async Chat Thread - #28/INFO]: <ilkspacedtcm> YAY
+[22:10:54] [Async Chat Thread - #29/INFO]: <ilkspacedtcm> where did my bum go
+[22:11:50] [Async Chat Thread - #29/INFO]: <ilkspacedtcm> bum comon
+[22:13:54] [Async Chat Thread - #30/INFO]: <ilkspacedtcm> BUK
+[22:13:56] [Async Chat Thread - #30/INFO]: <ilkspacedtcm> BUM
+[22:39:21] [User Authenticator #55/INFO]: UUID of player Dominating is 1a4e583b-dc1d-39bc-a694-127e4628df09
+[22:39:21] [Server thread/INFO]: Dominating[/0:0:0:0:0:0:0:1:54116] logged in with entity id 62181 at ([world]899.8431559417835, 68.0, 828.8526457777333)
+[22:39:44] [Server thread/INFO]: Dominating lost connection: Disconnected
+[22:39:44] [Server thread/INFO]: Dominating left the game
+[22:41:24] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[22:41:24] [Server thread/INFO]: ilkspacedtcm left the game
+[22:42:50] [User Authenticator #56/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[22:42:50] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:60094] logged in with entity id 62601 at ([world]1289.699999988079, 65.0, 2403.1855507966775)
+[22:43:01] [Async Chat Thread - #31/INFO]: <Da_Doge_Dog> vro is not on
+[22:45:33] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[22:45:33] [Server thread/INFO]: Da_Doge_Dog left the game
+[22:47:06] [User Authenticator #57/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[22:47:06] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:44210] logged in with entity id 63058 at ([world]1248.7462582115027, 54.0, 2347.300000011921)
+[22:47:35] [Server thread/INFO]: [Server] hhh
+[22:47:39] [User Authenticator #57/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[22:47:39] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:39618] logged in with entity id 63370 at ([world]1347.7538301628633, 5.0, 2500.903319488637)
+[22:47:45] [Async Chat Thread - #32/INFO]: <ilkspacedtcm> my brother is being a bum
+[22:47:56] [Async Chat Thread - #32/INFO]: <Da_Doge_Dog> L
+[22:47:56] [Async Chat Thread - #32/INFO]: <ilkspacedtcm> and wont get downstairs so we can leave
+[22:48:04] [Async Chat Thread - #32/INFO]: <Da_Doge_Dog> lol
+[22:48:57] [Async Chat Thread - #32/INFO]: <ilkspacedtcm> alright hes not a bum anymore bybyb
+[22:49:00] [Async Chat Thread - #32/INFO]: <ilkspacedtcm> ill be back
+[22:49:02] [Async Chat Thread - #32/INFO]: <Da_Doge_Dog> kk
+[22:49:03] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[22:49:03] [Server thread/INFO]: ilkspacedtcm left the game
+[22:49:16] [Server thread/INFO]: [Server] it shouldnt shut off, idk hope it doesnt
+[22:49:29] [Async Chat Thread - #32/INFO]: <Da_Doge_Dog> kk
+[23:04:00] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[23:04:00] [Server thread/INFO]: Da_Doge_Dog left the game
+[23:14:25] [User Authenticator #58/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[23:14:25] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:55626] logged in with entity id 64888 at ([world]291.58433201770356, 29.0, 255.4541893440769)
+[23:15:11] [Server thread/INFO]: BloodyTearsMC lost connection: Disconnected
+[23:15:11] [Server thread/INFO]: BloodyTearsMC left the game
+[23:20:48] [User Authenticator #59/INFO]: UUID of player BloodyTearsMC is 9f47c81d-8a41-3ec5-bce8-9271a0d8761b
+[23:20:48] [Server thread/INFO]: BloodyTearsMC[/0:0:0:0:0:0:0:1:47762] logged in with entity id 65049 at ([world]292.30000001192093, 32.0, 261.7049009420302)
+[23:21:08] [User Authenticator #59/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[23:21:08] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:44264] logged in with entity id 65069 at ([world]1388.6966024893848, 15.0, 2196.298003759825)
+[23:21:12] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> wsp
+[23:21:20] [Async Chat Thread - #33/INFO]: <Da_Doge_Dog> who is u
+[23:21:28] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> the new guy from lunch
+[23:21:40] [Async Chat Thread - #33/INFO]: <Da_Doge_Dog> oki
+[23:21:52] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> who is U
+[23:22:02] [Async Chat Thread - #33/INFO]: <Da_Doge_Dog> doge duhhh
+[23:22:16] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> kk
+[23:22:31] [Async Chat Thread - #33/INFO]: <Da_Doge_Dog> :D
+[23:22:35] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> gettin iron rn
+[23:22:42] [Async Chat Thread - #33/INFO]: <Da_Doge_Dog> oki
+[23:22:58] [Async Chat Thread - #33/INFO]: <BloodyTearsMC> and 18 minutes playtime ;=;
+[23:23:26] [Server thread/INFO]: BloodyTearsMC has made the advancement [Suit Up]
+[23:23:59] [Async Chat Thread - #34/INFO]: <BloodyTearsMC> brb
+[23:24:01] [Server thread/INFO]: BloodyTearsMC lost connection: Disconnected
+[23:24:01] [Server thread/INFO]: BloodyTearsMC left the game
+[23:24:02] [Async Chat Thread - #34/INFO]: <Da_Doge_Dog> kk
+[23:26:35] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[23:26:35] [Server thread/INFO]: Da_Doge_Dog left the game
+[23:33:07] [User Authenticator #60/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[23:33:07] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:41164] logged in with entity id 65756 at ([world]1348.699999988079, 5.0, 2499.8438143845806)
+[23:35:20] [User Authenticator #61/INFO]: UUID of player Da_Doge_Dog is 4943817d-c1ae-3a38-876a-cca5fb8b1670
+[23:35:20] [Server thread/INFO]: Da_Doge_Dog[/0:0:0:0:0:0:0:1:41130] logged in with entity id 66034 at ([world]1359.2144783579588, 16.0, 2167.0243973144948)
+[23:35:27] [Async Chat Thread - #35/INFO]: <Da_Doge_Dog> ello
+[23:35:28] [Async Chat Thread - #35/INFO]: <ilkspacedtcm> there you are
+[23:35:34] [Async Chat Thread - #35/INFO]: <ilkspacedtcm> wsg
+[23:36:49] [Async Chat Thread - #36/INFO]: <ilkspacedtcm> oh shit lets go
+[23:36:54] [Async Chat Thread - #36/INFO]: <Da_Doge_Dog> wut
+[23:37:00] [Async Chat Thread - #36/INFO]: <ilkspacedtcm> my potatos grew
+[23:37:05] [Async Chat Thread - #36/INFO]: <Da_Doge_Dog> YAY
+[23:39:08] [Async Chat Thread - #37/INFO]: <ilkspacedtcm> *sigh* do we want skellys to be 1 shot
+[23:39:13] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[23:39:13] [Server thread/INFO]: ilkspacedtcm left the game
+[23:40:38] [Server thread/INFO]: [Server] it refreshed TvT
+[23:40:46] [Server thread/INFO]: [Server] do we want skellys to be 1 shot though?
+[23:40:48] [Async Chat Thread - #38/INFO]: <Da_Doge_Dog> bruh
+[23:40:50] [Server thread/INFO]: [Server] i think i could do that
+[23:40:58] [Async Chat Thread - #38/INFO]: <Da_Doge_Dog> uh ok
+[23:41:05] [Server thread/INFO]: [Server] do you want it though
+[23:41:09] [Async Chat Thread - #38/INFO]: <Da_Doge_Dog> ye
+[23:41:12] [Server thread/INFO]: [Server] k
+[23:41:21] [Server thread/INFO]: [Server] i need soul sand now :,
+[23:41:26] [User Authenticator #62/INFO]: UUID of player ilkspacedtcm is d3b0f2c5-bc37-356a-b104-62bf575437fa
+[23:41:26] [Server thread/INFO]: ilkspacedtcm[/0:0:0:0:0:0:0:1:37052] logged in with entity id 67554 at ([world]1345.4623596473089, 4.9375, 2500.3406882702834)
+[23:41:35] [Async Chat Thread - #38/INFO]: <ilkspacedtcm> shit i need to piss
+[23:41:36] [Async Chat Thread - #38/INFO]: <Da_Doge_Dog> i think i put
+[23:41:44] [Async Chat Thread - #38/INFO]: <Da_Doge_Dog> soul sand in a chest
+[23:41:49] [Server thread/INFO]: ilkspacedtcm issued server command: /afk
+[23:43:29] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> fucking cave spiders
+[23:43:57] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> how much iron do u have
+[23:44:09] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> 35
+[23:44:15] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> k
+[23:44:25] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> i need like hella iron btw
+[23:44:54] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> yo
+[23:44:59] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> wut
+[23:45:00] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> i might have
+[23:45:15] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> found a zombie spawner
+[23:45:28] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> im not doing shit with a zomby spawner
+[23:45:32] [Async Chat Thread - #39/INFO]: <Da_Doge_Dog> ok
+[23:46:22] [Async Chat Thread - #39/INFO]: <ilkspacedtcm> fuck
+[23:48:33] [Async Chat Thread - #40/INFO]: <ilkspacedtcm> uh guys
+[23:48:39] [Async Chat Thread - #40/INFO]: <ilkspacedtcm> i dont like this gammeee
+[23:49:56] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> bruh ima go
+[23:49:59] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> why
+[23:50:00] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> im board af
+[23:50:04] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> wait no
+[23:50:07] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> wut
+[23:50:08] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> i need help twin
+[23:50:17] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> ill hel u tmr then
+[23:50:20] [Server thread/INFO]: ilkspacedtcm issued server command: /i really need
+[23:50:22] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> vro
+[23:50:31] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> TvT
+[23:50:38] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> please dont leave me here
+[23:50:46] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> im over 1k blocks away anyway
+[23:50:52] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> bruh
+[23:51:33] [Async Chat Thread - #41/INFO]: <Da_Doge_Dog> bye
+[23:51:36] [Async Chat Thread - #41/INFO]: <ilkspacedtcm> bye
+[23:51:40] [Server thread/INFO]: Da_Doge_Dog lost connection: Disconnected
+[23:51:40] [Server thread/INFO]: Da_Doge_Dog left the game
+[23:51:55] [Server thread/INFO]: ilkspacedtcm lost connection: Disconnected
+[23:51:55] [Server thread/INFO]: ilkspacedtcm left the game
+[23:51:58] [Server thread/INFO]: Stopping the server
+[23:51:58] [Server thread/INFO]: Stopping server
+[23:51:58] [Server thread/INFO]: Saving players
+[23:51:58] [Server thread/INFO]: Saving worlds
+[23:51:58] [Server thread/INFO]: Saving chunks for level 'world'/minecraft:overworld
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:51:58] [Server thread/INFO]: Saving chunks for level 'world_nether'/minecraft:the_nether
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:51:58] [Server thread/INFO]: Saving chunks for level 'world_the_end'/minecraft:the_end
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[23:51:58] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
